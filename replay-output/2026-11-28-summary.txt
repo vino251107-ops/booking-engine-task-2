@@ -1,0 +1,19 @@
+Khelbaadi replay 2026-11-28
+requests 497
+hold 201 175
+hold 400 INVALID_INPUT 5
+hold 400 INVALID_PHONE 10
+hold 404 NO_SUCH_SLOT 36
+hold 409 HOLD_LIMIT 4
+hold 409 SLOT_TAKEN 45
+hold 422 TOO_FAR 4
+hold 422 TOO_SOON 1
+confirm 200 131
+confirm 409 HOLD_RELEASED 4
+confirm SKIPPED UNKNOWN_HOLD 3
+release 204 9
+grid 200 70
+grid digest 5cace0e0
+bookings 131
+booked value ₹1,69,400
+fingerprint 98fc236010
