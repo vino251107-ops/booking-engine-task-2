@@ -1,89 +1,78 @@
-# Task 2: Booking Engine Bug Fixes
+\# Task 2: Booking Engine Bug Fixes
 
-## Project Overview
 
-This project is a booking engine for Khelbaadi Turfs, built as part of a Full Stack Development Internship task.
 
-The application allows users to view available sports slots, check pricing, and manage bookings.
+\## Project Overview
 
-## Technologies Used
 
-- JavaScript
-- Node.js
-- HTML
-- CSS
-- SQLite
-- Node.js Test Runner
 
-## Bug Fixes Completed
+A sports slot booking engine developed as part of a Full Stack Development Internship task.
 
-### 1. Saturday Late-Night Slot
-- Fixed the missing 11 PM booking slot.
-- Updated venue closing-hour handling.
 
-### 2. Peak-Hour Pricing
-- Fixed incorrect weekday peak-hour pricing.
-- Peak pricing now starts at 5 PM.
 
-### 3. Indian Phone Number Validation
-- Fixed phone number validation for +91 numbers.
-- Supports different Indian mobile number formats.
+Users can view available slots, check prices, and manage bookings.
 
-### Additional Fixes
-- Corrected expired hold availability.
-- Fixed booking confirmation and retry handling.
-- Corrected special-date surcharge calculations.
-- Improved rupee and time formatting.
 
-## Testing
 
-All automated tests passed successfully.
+\## Technologies Used
 
-**Test Results:**
-- Total tests: 39
-- Passed: 39
-- Failed: 0
 
-## How to Run Locally
 
-1. Clone the repository:
+\- JavaScript
+
+\- Node.js
+
+\- HTML
+
+\- CSS
+
+\- SQLite
+
+
+
+\## Bug Fixes Completed
+
+
+
+1\. Fixed missing Saturday 11 PM slots.
+
+2\. Fixed weekday peak-hour pricing from 5 PM.
+
+3\. Fixed Indian phone number validation for +91 numbers.
+
+4\. Fixed expired booking holds.
+
+5\. Fixed special-date surcharge calculations.
+
+6\. Improved booking confirmation and price formatting.
+
+
+
+\## Test Results
+
+
+
+\- Total tests: 39
+
+\- Passed: 39
+
+\- Failed: 0
+
+
+
+All 39 automated tests passed successfully.
+
+
+
+\## How to Run
+
+
+
+Install dependencies if required:
+
+
 
 ```bash
-git clone https://github.com/vino251107-ops/booking-engine-task-2.git
-```
 
-2. Open the project folder:
+npm install
 
-```bash
-cd booking-engine-task-2
-```
-
-3. Navigate to the starter folder if needed.
-
-4. Run the tests:
-
-```bash
-npm test
-```
-
-5. Start the demo:
-
-```bash
-npm run demo
-```
-
-6. Open in your browser:
-
-```text
-http://localhost:3000
-```
-
-## Repository
-
-[GitHub Repository](https://github.com/vino251107-ops/booking-engine-task-2)
-
----
-
-**Internship Task:** Full Stack Development – Task 2  
-**Project:** Booking Engine Bug Fixes  
-**Status:** Completed
