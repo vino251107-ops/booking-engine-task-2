@@ -22,7 +22,8 @@ if (nowArg) {
 const port = Number(process.env.PORT) || 3000;
 const { server } = createApp({ dbPath: process.env.KB_DB || 'khelbaadi.db' });
 
-server.listen(port, '127.0.0.1', () => {
+
+  server.listen(port, '0.0.0.0', () => {
   console.log(`Khelbaadi booking is running on http://localhost:${port}`);
   if (nowArg) console.log(`Demo clock started at ${nowArg.slice('--now='.length)}`);
   if (tzArg) console.log(`This computer now pretends to be in the ${process.env.TZ} time zone`);
